@@ -1,0 +1,17 @@
+/
+/robots.txt
+/sitemap.xml
+/.well-known/security.txt
+/admin
+/login
+/auth
+/reset
+/token
+/api
+/api/workspace
+/api/patients?limit=1
+/api/doctors?limit=1
+/health
+/status
+/__codex_training_not_found_20261213__
+
