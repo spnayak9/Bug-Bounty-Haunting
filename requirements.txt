@@ -1,0 +1,20 @@
+# HTTP and API testing
+httpx==0.28.1
+requests==2.32.5
+
+# Browser automation
+playwright==1.57.0
+
+# HTML parsing
+beautifulsoup4==4.14.3
+lxml==6.0.2
+
+# Testing and reporting
+pytest==9.0.2
+pytest-html==4.1.1
+pytest-xdist==3.8.0
+
+# Configuration and readable output
+python-dotenv==1.2.1
+rich==14.2.0
+
